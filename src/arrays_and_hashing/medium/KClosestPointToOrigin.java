@@ -1,4 +1,4 @@
-package arrays_and_hashing.easy;
+package arrays_and_hashing.medium;
 
 import java.util.Arrays;
 import java.util.PriorityQueue;
