@@ -1,31 +1,25 @@
 package sliding_window;
 
-import java.util.Arrays;
-import java.util.Comparator;
-
 public class MaximumAverageSubArrI {
 
     public static void main(String[] args) {
-        System.out.println(findMaxAverage(new int[]{0, 1, 1, 3, 3}, 4));
+        System.out.println(findMaxAverage(new int[]{1, 12, -5, -6, 50, 3}, 4)); // 12.75
     }
 
+    // Fixed-size sliding window: add the element entering the window and
+    // subtract the one leaving it, so each window sum costs O(1).
+    // O(n) time, O(1) space.
     public static double findMaxAverage(int[] nums, int k) {
-        double maxAvg = 0;
-        if (nums.length == 1) {
-            return (double) nums[0];
-        }
-        for (int i = 0; i <= nums.length - k; i++) {
-            maxAvg = Math.max(average(nums, i, k), maxAvg);
-        }
-        return maxAvg;
-    }
-
-    static double average(int[] nums, int start, int k) {
         int sum = 0;
-        System.out.println(start + " " + k);
-        for (int i = start; i < start + k; i++) {
+        for (int i = 0; i < k; i++) {
             sum += nums[i];
         }
-        return (double) sum / k;
+
+        int maxSum = sum;
+        for (int R = k; R < nums.length; R++) {
+            sum += nums[R] - nums[R - k];
+            maxSum = Math.max(maxSum, sum);
+        }
+        return (double) maxSum / k;
     }
 }

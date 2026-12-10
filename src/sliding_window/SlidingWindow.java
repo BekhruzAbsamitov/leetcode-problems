@@ -60,7 +60,7 @@ public class SlidingWindow {
             totalSum += nums[R];
             while (totalSum >= target) {
                 length = Math.min(R - L + 1, length);
-                totalSum -= nums[R];
+                totalSum -= nums[L];
                 L++;
             }
         }
