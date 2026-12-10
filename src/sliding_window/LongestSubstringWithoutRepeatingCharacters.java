@@ -17,11 +17,13 @@ public class LongestSubstringWithoutRepeatingCharacters {
         for (int R = 0; R < n; R++) {
             char ch = s.charAt(R);
 
-            if (set.contains(ch)) {
-                L = R;
-            } else {
-                set.add(ch);
+            // Shrink the window from the left until ch is no longer in it.
+            while (set.contains(ch)) {
+                set.remove(s.charAt(L));
+                L++;
             }
+            set.add(ch);
+            maxLength = Math.max(maxLength, R - L + 1);
         }
         return maxLength;
 
