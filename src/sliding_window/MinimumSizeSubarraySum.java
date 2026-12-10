@@ -1,12 +1,9 @@
 package sliding_window;
 
-import java.util.Arrays;
-import java.util.Comparator;
-
 public class MinimumSizeSubarraySum {
 
     public static void main(String[] args) {
-        System.out.println(Arrays.equals(new int[]{2,1}, new int[]{1,2}));
+        System.out.println(minSubArrayLen(7, new int[]{2, 3, 1, 2, 4, 3})); // 2
     }
 
     public static int minSubArrayLen(int target, int[] nums) {

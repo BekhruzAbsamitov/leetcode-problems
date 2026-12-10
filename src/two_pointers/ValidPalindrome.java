@@ -1,7 +1,5 @@
 package two_pointers;
 
-import java.util.Arrays;
-
 public class ValidPalindrome {
 
     public boolean isPalindrome(String s) {

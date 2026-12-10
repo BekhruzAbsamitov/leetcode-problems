@@ -1,7 +1,5 @@
 package sorting;
 
-import java.util.Arrays;
-
 public class HeightChecker {
 
     public int heightChecker(int[] heights) {

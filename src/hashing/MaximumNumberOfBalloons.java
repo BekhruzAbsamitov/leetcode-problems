@@ -1,8 +1,5 @@
 package hashing;
 
-import java.util.HashMap;
-import java.util.Map;
-
 public class MaximumNumberOfBalloons {
 
     public int maxNumberOfBalloons(String text) {

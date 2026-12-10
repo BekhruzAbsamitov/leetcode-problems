@@ -2,7 +2,6 @@ package strings;
 
 public class LongestCommonPrefix {
     public static void main(String[] args) {
-        System.out.println("abcde".indexOf("abcdee"));
         System.out.println(longestCommonPrefix(new String[]{"b", "bag", "bank", "band"}));
     }
 

@@ -3,7 +3,7 @@ package dynamic_programming;
 public class MaxProductSubarray {
 
     public static void main(String[] args) {
-        maxProduct(new int[]{2, 3, -2, 0, 4});
+        System.out.println(maxProduct(new int[]{2, 3, -2, 4})); // 6
     }
 
     static int maxProduct(int[] nums) {
@@ -17,7 +17,6 @@ public class MaxProductSubarray {
             curMin = Math.min(temp, Math.min(n * curMin, n));
 
             res = Math.max(res, curMax);
-            System.out.println("Min: " + curMin + ", Max: " + curMax + ", res: " + res);
         }
 
         return res;
