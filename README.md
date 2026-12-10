@@ -94,8 +94,6 @@ These files implement common techniques from scratch. They are practice, not Lee
 | Heap | [Heap.java](src/arrays_and_hashing/easy/Heap.java) | Array-based min-heap with `push` and `pop` |
 | Kadane's algorithm | [KadanesAlgorithm.java](src/arrays_and_hashing/easy/KadanesAlgorithm.java) | Maximum subarray sum: brute force, Kadane's, and returning the subarray bounds |
 | Sliding window | [SlidingWindow.java](src/arrays_and_hashing/easy/SlidingWindow.java) | Duplicates within distance `k`, longest and shortest subarray patterns |
-| Practice | [Solution.java](src/arrays_and_hashing/Solution.java) | Coding-assessment style exercise |
-| Practice | [HashImplementation.java](src/arrays_and_hashing/HashImplementation.java) | Placeholder (empty) |
 
 ## Adding a new problem
 
