@@ -4,41 +4,6 @@ My Java solutions to LeetCode problems, plus a few notes on core algorithms and 
 
 **61 problems solved:** 40 Easy · 21 Medium
 
-## Requirements
-
-- **JDK 25 (LTS).** The solutions target Java 25, the current long-term-support release. Any JDK 25 distribution works, for example [Amazon Corretto 25](https://corretto.aws/).
-- No other libraries or build tools are needed: the solutions use only the Java standard library.
-- IntelliJ IDEA is optional. Its project files (`.idea/` and `*.iml`) are not in the repository.
-
-## Getting started
-
-### IntelliJ IDEA
-
-1. Clone the repository:
-   ```bash
-   git clone git@github.com:BekhruzAbsamitov/leetcode-problems.git
-   ```
-2. Open the folder in IntelliJ IDEA.
-3. In **File → Project Structure → Project**, set the SDK to JDK 25 and the language level to 25.
-4. Open any solution that has a `main` method and click the green run arrow next to it.
-
-### Command line
-
-From the repository root, compile everything into `out/`:
-
-```bash
-javac -d out $(find src -name '*.java')
-```
-
-Run a solution that has a `main` method by its full class name:
-
-```bash
-java -cp out arrays_and_hashing.easy.QuickSort
-# [3, 4, 5, 7, 7]
-```
-
-Many solutions have no `main` method, because LeetCode calls the solution method directly. To try one locally, add a `main` method that calls it with example input.
-
 ## Project structure
 
 ```
