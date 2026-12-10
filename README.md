@@ -6,9 +6,9 @@ My Java solutions to LeetCode problems, plus a few notes on core algorithms and 
 
 ## Requirements
 
-- **JDK 22 or newer.** Some solutions use unnamed variables (`_`), which became standard in Java 22. They also use `List.getFirst()` and `removeLast()`, which were added in Java 21.
+- **JDK 25 (LTS).** The solutions target Java 25, the current long-term-support release. Any JDK 25 distribution works, for example [Amazon Corretto 25](https://corretto.aws/).
 - No other libraries or build tools are needed: the solutions use only the Java standard library.
-- IntelliJ IDEA is optional. The repository includes its project files (`.idea/` and `leetcode-problems.iml`).
+- IntelliJ IDEA is optional. Its project files (`.idea/` and `*.iml`) are not in the repository.
 
 ## Getting started
 
@@ -19,7 +19,7 @@ My Java solutions to LeetCode problems, plus a few notes on core algorithms and 
    git clone git@github.com:BekhruzAbsamitov/leetcode-problems.git
    ```
 2. Open the folder in IntelliJ IDEA.
-3. In **File → Project Structure → Project**, set the SDK to JDK 22 or newer.
+3. In **File → Project Structure → Project**, set the SDK to JDK 25 and the language level to 25.
 4. Open any solution that has a `main` method and click the green run arrow next to it.
 
 ### Command line
