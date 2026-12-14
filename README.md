@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**61 problems solved:** 40 Easy · 21 Medium
+**66 problems solved:** 40 Easy · 26 Medium
 
 ## Project structure
 
@@ -18,10 +18,12 @@ src/
 ├── heap/                  # priority queues and top-k problems
 ├── design/                # data structure design problems
 ├── sorting/
+├── greedy/
+├── backtracking/
 └── dynamic_programming/
 ```
 
-Each file holds the solution to one problem, and the class is named after the problem. Problems are grouped by the main technique the solution uses, and each folder is a Java package of the same name.
+Each file holds the solution to one problem (except `Subset.java`, which solves both Subsets and Subsets II), and the class is named after the problem. Problems are grouped by the main technique the solution uses, and each folder is a Java package of the same name.
 
 ## Problems
 
@@ -34,12 +36,17 @@ Each file holds the solution to one problem, and the class is named after the pr
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | [ContainerWithMostWater.java](src/two_pointers/ContainerWithMostWater.java) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | [LongestCommonPrefix.java](src/strings/LongestCommonPrefix.java) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two pointers | [RemoveElement.java](src/two_pointers/RemoveElement.java) |
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy | [JumpGameII.java](src/greedy/JumpGameII.java) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hashing | [GroupAnagrams.java](src/hashing/GroupAnagrams.java) |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Greedy | [JumpGame.java](src/greedy/JumpGame.java) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Intervals | [InsertInterval.java](src/intervals/InsertInterval.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Arrays | [PlusOne.java](src/arrays/PlusOne.java) |
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | Backtracking | [Subset.java](src/backtracking/Subset.java) |
+| 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | Backtracking | [Subset.java](src/backtracking/Subset.java) |
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Arrays | [PascalTriangle.java](src/arrays/PascalTriangle.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | [ValidPalindrome.java](src/two_pointers/ValidPalindrome.java) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hashing | [LongestConsecutiveSequence.java](src/hashing/LongestConsecutiveSequence.java) |
+| 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy | [GasStation.java](src/greedy/GasStation.java) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Dynamic programming | [MaxProductSubarray.java](src/dynamic_programming/MaxProductSubarray.java) |
 | 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) 🔒 | Medium | Strings | [OneEditDistance.java](src/strings/OneEditDistance.java) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Hashing | [MajorityElement.java](src/hashing/MajorityElement.java) |
