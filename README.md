@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**68 problems solved:** 40 Easy · 28 Medium
+**70 problems solved:** 40 Easy · 30 Medium
 
 ## Project structure
 
@@ -79,6 +79,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Prefix sum | [FindPivotIndex.java](src/prefix_sum/FindPivotIndex.java) |
 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) 🔒 | Easy | Hashing | [SentenceSimilarity.java](src/hashing/SentenceSimilarity.java) |
 | 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy | [PartitionLabels.java](src/greedy/PartitionLabels.java) |
+| 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Medium | Greedy | [BoatsToSavePeople.java](src/greedy/BoatsToSavePeople.java) |
 | 929 | [Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/) | Easy | Hashing | [UniqueEmailAddresses.java](src/hashing/UniqueEmailAddresses.java) |
 | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heap | [KClosestPointToOrigin.java](src/heap/KClosestPointToOrigin.java) |
 | 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | [IntervalListIntersections.java](src/intervals/IntervalListIntersections.java) |
@@ -89,6 +90,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Easy | Hashing | [MaximumNumberOfBalloons.java](src/hashing/MaximumNumberOfBalloons.java) |
 | 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) 🔒 | Medium | Hashing | [FindSmallestCommonElement.java](src/hashing/FindSmallestCommonElement.java) |
 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | Arrays | [ReplaceWithGreatestElementOnRightSide.java](src/arrays/ReplaceWithGreatestElementOnRightSide.java) |
+| 1338 | [Reduce Array Size to The Half](https://leetcode.com/problems/reduce-array-size-to-the-half/) | Medium | Greedy | [ReduceArraySizeToTheHalf.java](src/greedy/ReduceArraySizeToTheHalf.java) |
 | 1426 | [Counting Elements](https://leetcode.com/problems/counting-elements/) 🔒 | Easy | Hashing | [CountingElements.java](src/hashing/CountingElements.java) |
 | 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) 🔒 | Easy | Strings | [PerformStringShifts.java](src/strings/PerformStringShifts.java) |
 | 1429 | [First Unique Number](https://leetcode.com/problems/first-unique-number/) 🔒 | Medium | Design | [FirstUnique.java](src/design/FirstUnique.java) |
