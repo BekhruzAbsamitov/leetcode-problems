@@ -67,7 +67,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 359 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) 🔒 | Easy | Design | [Logger.java](src/design/Logger.java) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two pointers | [IsSubsequence.java](src/two_pointers/IsSubsequence.java) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Heap | [SortCharactersByFrequency.java](src/heap/SortCharactersByFrequency.java) |
-| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy | [MinimumNumberOfArrowsToBurstBallons.java](src/greedy/MinimumNumberOfArrowsToBurstBallons.java) |
+| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy | [MinimumNumberOfArrowsToBurstBalloons.java](src/greedy/MinimumNumberOfArrowsToBurstBalloons.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Arrays | [MaxConsecutiveOnes.java](src/arrays/MaxConsecutiveOnes.java) |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) 🔒 | Medium | Arrays | [LonelyPixelOne.java](src/arrays/LonelyPixelOne.java) |
 | 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) 🔒 | Easy | Design | [StringIterator.java](src/design/StringIterator.java) |

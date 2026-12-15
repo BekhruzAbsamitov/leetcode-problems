@@ -2,7 +2,7 @@ package greedy;
 
 import java.util.Arrays;
 
-public class MinimumNumberOfArrowsToBurstBallons {
+public class MinimumNumberOfArrowsToBurstBalloons {
 
     public int findMinArrowShots(int[][] points) {
 
