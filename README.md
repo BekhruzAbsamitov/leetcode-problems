@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**66 problems solved:** 40 Easy · 26 Medium
+**68 problems solved:** 40 Easy · 28 Medium
 
 ## Project structure
 
@@ -67,6 +67,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 359 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) 🔒 | Easy | Design | [Logger.java](src/design/Logger.java) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two pointers | [IsSubsequence.java](src/two_pointers/IsSubsequence.java) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Heap | [SortCharactersByFrequency.java](src/heap/SortCharactersByFrequency.java) |
+| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy | [MinimumNumberOfArrowsToBurstBallons.java](src/greedy/MinimumNumberOfArrowsToBurstBallons.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Arrays | [MaxConsecutiveOnes.java](src/arrays/MaxConsecutiveOnes.java) |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) 🔒 | Medium | Arrays | [LonelyPixelOne.java](src/arrays/LonelyPixelOne.java) |
 | 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) 🔒 | Easy | Design | [StringIterator.java](src/design/StringIterator.java) |
@@ -77,6 +78,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Design | [MyHashMap.java](src/design/MyHashMap.java) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Prefix sum | [FindPivotIndex.java](src/prefix_sum/FindPivotIndex.java) |
 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) 🔒 | Easy | Hashing | [SentenceSimilarity.java](src/hashing/SentenceSimilarity.java) |
+| 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy | [PartitionLabels.java](src/greedy/PartitionLabels.java) |
 | 929 | [Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/) | Easy | Hashing | [UniqueEmailAddresses.java](src/hashing/UniqueEmailAddresses.java) |
 | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heap | [KClosestPointToOrigin.java](src/heap/KClosestPointToOrigin.java) |
 | 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | [IntervalListIntersections.java](src/intervals/IntervalListIntersections.java) |
