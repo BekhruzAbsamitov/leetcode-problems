@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**70 problems solved:** 40 Easy · 30 Medium
+**71 problems solved:** 40 Easy · 31 Medium
 
 ## Project structure
 
@@ -20,6 +20,7 @@ src/
 ├── sorting/
 ├── greedy/
 ├── backtracking/
+├── graphs/                # grid and graph traversal (DFS/BFS)
 └── dynamic_programming/
 ```
 
@@ -52,6 +53,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Hashing | [MajorityElement.java](src/hashing/MajorityElement.java) |
 | 186 | [Reverse Words in a String II](https://leetcode.com/problems/reverse-words-in-a-string-ii/) 🔒 | Medium | Two pointers | [ReverseWordsStringII.java](src/two_pointers/ReverseWordsStringII.java) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Arrays | [RotateArray.java](src/arrays/RotateArray.java) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | [NumberOfIslands.java](src/graphs/NumberOfIslands.java) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hashing | [IsomorphicStrings.java](src/hashing/IsomorphicStrings.java) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding window | [MinimumSizeSubarraySum.java](src/sliding_window/MinimumSizeSubarraySum.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hashing | [ContainsDuplicates.java](src/hashing/ContainsDuplicates.java) |
