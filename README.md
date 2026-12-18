@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**72 problems solved:** 41 Easy · 31 Medium
+**75 problems solved:** 41 Easy · 34 Medium
 
 ## Project structure
 
@@ -76,6 +76,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Arrays | [CanPlaceFlowers.java](src/arrays/CanPlaceFlowers.java) |
 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays/) | Medium | Arrays | [MaximumDistanceArrays.java](src/arrays/MaximumDistanceArrays.java) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding window | [MaximumAverageSubArrI.java](src/sliding_window/MaximumAverageSubArrI.java) |
+| 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | Graphs | [MaxAreaOfIsland.java](src/graphs/MaxAreaOfIsland.java) |
 | 705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Design | [DesignHashset.java](src/design/DesignHashset.java) |
 | 706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Design | [MyHashMap.java](src/design/MyHashMap.java) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Prefix sum | [FindPivotIndex.java](src/prefix_sum/FindPivotIndex.java) |
@@ -86,9 +87,11 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 929 | [Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/) | Easy | Hashing | [UniqueEmailAddresses.java](src/hashing/UniqueEmailAddresses.java) |
 | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heap | [KClosestPointToOrigin.java](src/heap/KClosestPointToOrigin.java) |
 | 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | [IntervalListIntersections.java](src/intervals/IntervalListIntersections.java) |
+| 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Graphs | [RottingOranges.java](src/graphs/RottingOranges.java) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Easy | Sorting | [HeightChecker.java](src/sorting/HeightChecker.java) |
 | 1055 | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) 🔒 | Medium | Two pointers | [ShortestWayFormString.java](src/two_pointers/ShortestWayFormString.java) |
 | 1056 | [Confusing Number](https://leetcode.com/problems/confusing-number/) 🔒 | Easy | Hashing | [ConfusingNumber.java](src/hashing/ConfusingNumber.java) |
+| 1091 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium | Graphs | [ShortestPathInBinaryMatrix.java](src/graphs/ShortestPathInBinaryMatrix.java) |
 | 1165 | [Single-Row Keyboard](https://leetcode.com/problems/single-row-keyboard/) 🔒 | Easy | Hashing | [SingleRowKeyboard.java](src/hashing/SingleRowKeyboard.java) |
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Easy | Hashing | [MaximumNumberOfBalloons.java](src/hashing/MaximumNumberOfBalloons.java) |
 | 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) 🔒 | Medium | Hashing | [FindSmallestCommonElement.java](src/hashing/FindSmallestCommonElement.java) |
