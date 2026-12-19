@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**75 problems solved:** 41 Easy · 34 Medium
+**77 problems solved:** 41 Easy · 36 Medium
 
 ## Project structure
 
@@ -47,6 +47,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Arrays | [PascalTriangle.java](src/arrays/PascalTriangle.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | [ValidPalindrome.java](src/two_pointers/ValidPalindrome.java) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hashing | [LongestConsecutiveSequence.java](src/hashing/LongestConsecutiveSequence.java) |
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Graphs | [CloneGraph.java](src/graphs/CloneGraph.java) |
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy | [GasStation.java](src/greedy/GasStation.java) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Dynamic programming | [MaxProductSubarray.java](src/dynamic_programming/MaxProductSubarray.java) |
 | 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) 🔒 | Medium | Strings | [OneEditDistance.java](src/strings/OneEditDistance.java) |
@@ -55,6 +56,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Arrays | [RotateArray.java](src/arrays/RotateArray.java) |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | [NumberOfIslands.java](src/graphs/NumberOfIslands.java) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hashing | [IsomorphicStrings.java](src/hashing/IsomorphicStrings.java) |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | [CourseSchedule.java](src/graphs/CourseSchedule.java) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding window | [MinimumSizeSubarraySum.java](src/sliding_window/MinimumSizeSubarraySum.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hashing | [ContainsDuplicates.java](src/hashing/ContainsDuplicates.java) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Design | [MyQueue.java](src/design/MyQueue.java) |
