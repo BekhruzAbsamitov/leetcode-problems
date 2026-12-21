@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**77 problems solved:** 41 Easy · 36 Medium
+**79 problems solved:** 41 Easy · 38 Medium
 
 ## Project structure
 
@@ -47,6 +47,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Arrays | [PascalTriangle.java](src/arrays/PascalTriangle.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | [ValidPalindrome.java](src/two_pointers/ValidPalindrome.java) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hashing | [LongestConsecutiveSequence.java](src/hashing/LongestConsecutiveSequence.java) |
+| 130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Graphs | [SurroundedRegions.java](src/graphs/SurroundedRegions.java) |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Graphs | [CloneGraph.java](src/graphs/CloneGraph.java) |
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy | [GasStation.java](src/greedy/GasStation.java) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Dynamic programming | [MaxProductSubarray.java](src/dynamic_programming/MaxProductSubarray.java) |
@@ -74,6 +75,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy | [MinimumNumberOfArrowsToBurstBalloons.java](src/greedy/MinimumNumberOfArrowsToBurstBalloons.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Arrays | [MaxConsecutiveOnes.java](src/arrays/MaxConsecutiveOnes.java) |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) 🔒 | Medium | Arrays | [LonelyPixelOne.java](src/arrays/LonelyPixelOne.java) |
+| 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | Graphs | [_01Matrix.java](src/graphs/_01Matrix.java) |
 | 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) 🔒 | Easy | Design | [StringIterator.java](src/design/StringIterator.java) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Arrays | [CanPlaceFlowers.java](src/arrays/CanPlaceFlowers.java) |
 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays/) | Medium | Arrays | [MaximumDistanceArrays.java](src/arrays/MaximumDistanceArrays.java) |
