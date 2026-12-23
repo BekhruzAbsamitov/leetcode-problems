@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**81 problems solved:** 41 Easy · 40 Medium
+**82 problems solved:** 41 Easy · 41 Medium
 
 ## Project structure
 
@@ -106,6 +106,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 1426 | [Counting Elements](https://leetcode.com/problems/counting-elements/) 🔒 | Easy | Hashing | [CountingElements.java](src/hashing/CountingElements.java) |
 | 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) 🔒 | Easy | Strings | [PerformStringShifts.java](src/strings/PerformStringShifts.java) |
 | 1429 | [First Unique Number](https://leetcode.com/problems/first-unique-number/) 🔒 | Medium | Design | [FirstUnique.java](src/design/FirstUnique.java) |
+| 1514 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium | Graphs | [PathWithMaximumProbability.java](src/graphs/PathWithMaximumProbability.java) |
 | 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | Easy | Arrays | [MaximumAscendingSubarraySum.java](src/arrays/MaximumAscendingSubarraySum.java) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Hashing | [KthDistinctStringinanArray.java](src/hashing/KthDistinctStringinanArray.java) |
 | 2486 | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/) | Medium | Two pointers | [AppendCharactersToStringToMakeSubsequence.java](src/two_pointers/AppendCharactersToStringToMakeSubsequence.java) |
