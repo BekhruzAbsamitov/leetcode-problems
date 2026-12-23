@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**79 problems solved:** 41 Easy · 38 Medium
+**81 problems solved:** 41 Easy · 40 Medium
 
 ## Project structure
 
@@ -20,7 +20,7 @@ src/
 ├── sorting/
 ├── greedy/
 ├── backtracking/
-├── graphs/                # grid and graph traversal (DFS/BFS)
+├── graphs/                # grid and graph traversal (DFS/BFS), shortest paths
 └── dynamic_programming/
 ```
 
@@ -71,6 +71,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Hashing | [IntersectionOfTwoArraysII.java](src/hashing/IntersectionOfTwoArraysII.java) |
 | 359 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) 🔒 | Easy | Design | [Logger.java](src/design/Logger.java) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two pointers | [IsSubsequence.java](src/two_pointers/IsSubsequence.java) |
+| 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Graphs | [PacificAtlanticWaterFlow.java](src/graphs/PacificAtlanticWaterFlow.java) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Heap | [SortCharactersByFrequency.java](src/heap/SortCharactersByFrequency.java) |
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy | [MinimumNumberOfArrowsToBurstBalloons.java](src/greedy/MinimumNumberOfArrowsToBurstBalloons.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Arrays | [MaxConsecutiveOnes.java](src/arrays/MaxConsecutiveOnes.java) |
@@ -86,6 +87,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Prefix sum | [FindPivotIndex.java](src/prefix_sum/FindPivotIndex.java) |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Graphs | [FloodFill.java](src/graphs/FloodFill.java) |
 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) 🔒 | Easy | Hashing | [SentenceSimilarity.java](src/hashing/SentenceSimilarity.java) |
+| 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Graphs | [NetworkDelayTime.java](src/graphs/NetworkDelayTime.java) |
 | 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy | [PartitionLabels.java](src/greedy/PartitionLabels.java) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Medium | Greedy | [BoatsToSavePeople.java](src/greedy/BoatsToSavePeople.java) |
 | 929 | [Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/) | Easy | Hashing | [UniqueEmailAddresses.java](src/hashing/UniqueEmailAddresses.java) |
@@ -122,6 +124,7 @@ These files implement common techniques from scratch. They are practice, not Lee
 | Sorting | [QuickSort.java](src/sorting/QuickSort.java) | Quick sort with last-element pivot |
 | Heap | [Heap.java](src/heap/Heap.java) | Array-based min-heap with `push` and `pop` |
 | Kadane's algorithm | [KadanesAlgorithm.java](src/dynamic_programming/KadanesAlgorithm.java) | Maximum subarray sum: brute force, Kadane's, and returning the subarray bounds |
+| Dijkstra's algorithm | [Dijkstra.java](src/graphs/Dijkstra.java) | Shortest paths from a source in a weighted directed graph, using a min-heap |
 | Sliding window | [SlidingWindow.java](src/sliding_window/SlidingWindow.java) | Duplicates within distance `k`, longest and shortest subarray patterns |
 
 ## Adding a new problem
