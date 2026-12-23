@@ -13,7 +13,7 @@ public class Dijkstra {
 
         for (int[] edge : edges) {
             int s = edge[0], d = edge[1], w = edge[2];
-            adj.get(s).add(new int[]{s, w});
+            adj.get(s).add(new int[]{d, w});
         }
 
         Map<Integer, Integer> shortest = new HashMap<>();
@@ -32,7 +32,7 @@ public class Dijkstra {
             for (int[] pair : adj.get(n1)) {
                 int n2 = pair[0], w2 = pair[1];
                 if (!shortest.containsKey(n2)) {
-                    shortest.put(w2 + w1, n2);
+                    minHeap.offer(new int[]{w2 + w1, n2});
                 }
             }
         }
