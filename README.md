@@ -2,7 +2,7 @@
 
 My Java solutions to LeetCode problems, plus a few notes on core algorithms and data structures I wrote while practicing.
 
-**83 problems solved:** 41 Easy · 42 Medium
+**84 problems solved:** 42 Easy · 42 Medium
 
 ## Project structure
 
@@ -20,7 +20,8 @@ src/
 ├── sorting/
 ├── greedy/
 ├── backtracking/
-├── graphs/                # grid and graph traversal (DFS/BFS), shortest paths, minimum spanning trees
+├── graphs/                # grid and graph traversal (DFS/BFS), shortest paths, minimum spanning trees, topological sort
+├── trees/                 # tree-based data structures (union-find)
 └── dynamic_programming/
 ```
 
@@ -109,6 +110,7 @@ Each file holds the solution to one problem (except `Subset.java`, which solves 
 | 1514 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium | Graphs | [PathWithMaximumProbability.java](src/graphs/PathWithMaximumProbability.java) |
 | 1584 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Graphs | [MinCostToConnectAllPoints.java](src/graphs/MinCostToConnectAllPoints.java) |
 | 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | Easy | Arrays | [MaximumAscendingSubarraySum.java](src/arrays/MaximumAscendingSubarraySum.java) |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | [FindIfPathExistsInGraph.java](src/graphs/FindIfPathExistsInGraph.java) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Hashing | [KthDistinctStringinanArray.java](src/hashing/KthDistinctStringinanArray.java) |
 | 2486 | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/) | Medium | Two pointers | [AppendCharactersToStringToMakeSubsequence.java](src/two_pointers/AppendCharactersToStringToMakeSubsequence.java) |
 | 2678 | [Number of Senior Citizens](https://leetcode.com/problems/number-of-senior-citizens/) | Easy | Strings | [NumberOfSeniorCitizens.java](src/strings/NumberOfSeniorCitizens.java) |
@@ -128,6 +130,9 @@ These files implement common techniques from scratch. They are practice, not Lee
 | Kadane's algorithm | [KadanesAlgorithm.java](src/dynamic_programming/KadanesAlgorithm.java) | Maximum subarray sum: brute force, Kadane's, and returning the subarray bounds |
 | Dijkstra's algorithm | [Dijkstra.java](src/graphs/Dijkstra.java) | Shortest paths from a source in a weighted directed graph, using a min-heap |
 | Prim's algorithm | [Prim.java](src/graphs/Prim.java) | Minimum spanning tree cost of a weighted undirected graph, using a min-heap |
+| Kruskal's algorithm | [Kruskal.java](src/graphs/Kruskal.java) | Minimum spanning tree edges of a weighted undirected graph, using a min-heap and union-find |
+| Topological sort | [TopologicalSort.java](src/graphs/TopologicalSort.java) | Topological ordering of a DAG, with DFS and with Kahn's algorithm |
+| Union-find | [UnionFind.java](src/trees/UnionFind.java) | Disjoint set union with path compression and union by rank |
 | Sliding window | [SlidingWindow.java](src/sliding_window/SlidingWindow.java) | Duplicates within distance `k`, longest and shortest subarray patterns |
 
 ## Adding a new problem
